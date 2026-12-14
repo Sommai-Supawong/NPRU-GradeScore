@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap");
+@import "tailwindcss";
+
+:root {
+  font-family: "Noto Sans Thai", sans-serif;
+  font-optical-sizing: auto;
+}
+
+*,
+*::before,
+*::after {
+  font-family: "Noto Sans Thai", sans-serif;
+}
